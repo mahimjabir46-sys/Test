@@ -1,0 +1,17 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fitsSystemWindows="true">
+    <LinearLayout android:id="@+id/brand" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:gravity="center_horizontal" android:orientation="vertical">
+        <ImageView android:layout_width="180dp" android:layout_height="180dp" android:padding="10dp"
+            android:background="@drawable/card" android:src="@drawable/logo" android:contentDescription="@string/app_name"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:text="@string/app_name" android:textSize="36sp" android:textStyle="bold" android:textColor="@color/green"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:background="@drawable/pill" android:paddingHorizontal="20dp" android:paddingVertical="6dp"
+            android:text="@string/tagline" android:textColor="#FFFFFF" android:textSize="16sp"/>
+    </LinearLayout>
+    <ProgressBar android:layout_width="40dp" android:layout_height="40dp"
+        android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="60dp"
+        android:indeterminateTint="@color/orange"/>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">খাঁটি ঘর</string>
+    <string name="site_url">https://bazar.infy.click/</string>
+    <string name="tagline">খাঁটি খাবার, ঘরের দরজায়</string>
+    <string name="offline">ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না।\nসংযোগ চালু করে আবার চেষ্টা করুন।</string>
+    <string name="retry">আবার চেষ্টা করুন</string>
+</resources>

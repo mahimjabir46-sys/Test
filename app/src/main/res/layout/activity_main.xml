@@ -1,0 +1,17 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fitsSystemWindows="true">
+    <WebView android:id="@+id/web" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="4dp" android:max="100"
+        android:progressTint="@color/orange"/>
+    <LinearLayout android:id="@+id/offline" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@color/bg" android:gravity="center" android:orientation="vertical"
+        android:padding="32dp" android:visibility="gone">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center"
+            android:text="@string/offline" android:textSize="18sp" android:textColor="@color/green_dark"/>
+        <Button android:id="@+id/retry" android:layout_width="wrap_content" android:layout_height="52dp"
+            android:layout_marginTop="24dp" android:background="@drawable/pill" android:paddingHorizontal="32dp"
+            android:text="@string/retry" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+</FrameLayout>
